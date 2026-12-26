@@ -1,0 +1,8 @@
+{
+ "name":"lingvora",
+ "main":"lingvora-cloud/worker.mjs",
+ "compatibility_date":"2025-09-01",
+ "workers_dev":true,
+ "assets":{"directory":"./lingvora-cloud/public"},
+ "d1_databases":[{"binding":"DB","database_name":"lingvora-users"}]
+}
