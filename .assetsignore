@@ -1,0 +1,8 @@
+downloads/
+*.zip
+*.apk
+.git/
+.wrangler/
+node_modules/
+lingvora-cloud/
+wrangler.jsonc
